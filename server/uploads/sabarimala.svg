@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="55%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0d3b2e"/>
+    </linearGradient>
+    <linearGradient id="gold1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#926c15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <circle cx="400" cy="175" r="145" fill="none" stroke="url(#gold1)" stroke-width="1.5" stroke-opacity="0.35"/>
+  <circle cx="400" cy="175" r="115" fill="none" stroke="url(#gold1)" stroke-width="1" stroke-opacity="0.25"/>
+  <path d="M0 360 Q200 310 400 350 T800 340 L800 450 L0 450 Z" fill="#011f18" opacity="0.8"/>
+  <path d="M290 360 L290 250 L325 250 L345 190 L365 145 L385 100 L400 68 L415 100 L435 145 L455 190 L475 250 L510 250 L510 360 Z" fill="url(#gold1)" opacity="0.9"/>
+  <rect x="372" y="275" width="56" height="85" rx="28" fill="#022c22"/>
+  <line x1="400" y1="45" x2="400" y2="70" stroke="#fef3c7" stroke-width="3"/>
+  <circle cx="400" cy="42" r="6" fill="#facc15"/>
+  <text x="400" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#fef3c7" letter-spacing="3">SABARIMALA SREE DHARMA SASTHA</text>
+  <text x="400" y="430" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#d4af37" letter-spacing="4">PATHANAMTHITTA • KERALA</text>
+</svg>

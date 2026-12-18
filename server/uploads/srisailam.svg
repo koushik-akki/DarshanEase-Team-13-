@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#01241c"/>
+      <stop offset="60%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f3d30"/>
+    </linearGradient>
+    <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <path d="M0 340 Q180 285 360 330 Q560 280 800 335 L800 450 L0 450 Z" fill="#011914"/>
+  <path d="M275 355 L295 255 L335 255 L350 175 L378 125 L400 72 L422 125 L450 175 L465 255 L505 255 L525 355 Z" fill="url(#gold3)"/>
+  <path d="M368 355 L368 282 Q400 250 432 282 L432 355 Z" fill="#01241c"/>
+  <circle cx="400" cy="60" r="9" fill="#fef08a"/>
+  <text x="400" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#fef3c7" letter-spacing="3">SRISAILAM MALLIKARJUNA SWAMY</text>
+  <text x="400" y="430" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#d4af37" letter-spacing="4">NANDYAL • ANDHRA PRADESH</text>
+</svg>

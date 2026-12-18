@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background: radial-gradient(circle at top right, #064e3b 0%, #022c22 45%, #011812 100%);
+    color: #faf6ee;
+    @apply antialiased font-sans min-h-screen selection:bg-amber-400 selection:text-emerald-950;
+  }
+}
+
+/* Luxury Emerald & Gold Glassmorphism */
+.glass {
+  background: rgba(2, 44, 34, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 10px 35px -10px rgba(0, 0, 0, 0.55);
+}
+
+.glass-ivory {
+  background: rgba(250, 246, 238, 0.96);
+  color: #022c22;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+/* Interactive 3D hover lift for temple cards */
+.temple-card-3d {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+  transform-style: preserve-3d;
+}
+
+.temple-card-3d:hover {
+  transform: translateY(-6px) scale(1.015);
+  border-color: rgba(250, 204, 21, 0.55);
+  box-shadow: 0 22px 45px -12px rgba(212, 175, 55, 0.22), 0 10px 20px -10px rgba(0, 0, 0, 0.7);
+}
+
+/* Smooth page entrance */
+@keyframes pageFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-enter {
+  animation: pageFadeUp 0.35s ease-out forwards;
+}
+
+/* Gold shimmer accent text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #fef3c7 0%, #eab308 45%, #d4af37 70%, #fef08a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(1, 24, 18, 0.7);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.35);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.65);
+}

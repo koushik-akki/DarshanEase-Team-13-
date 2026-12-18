@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="55%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#113b2d"/>
+    </linearGradient>
+    <linearGradient id="gold5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)"/>
+  <path d="M180 355 L180 285 L240 285 L240 245 L300 245 L325 180 L365 120 L400 62 L435 120 L475 180 L500 245 L560 245 L560 285 L620 285 L620 355 Z" fill="url(#gold5)"/>
+  <rect x="372" y="280" width="56" height="75" rx="4" fill="#022c22"/>
+  <rect x="270" y="300" width="32" height="55" fill="#022c22"/>
+  <rect x="498" y="300" width="32" height="55" fill="#022c22"/>
+  <circle cx="400" cy="48" r="8" fill="#fef08a"/>
+  <text x="400" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="23" fill="#fef3c7" letter-spacing="2.5">YADADRI LAKSHMI NARASIMHA</text>
+  <text x="400" y="430" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#d4af37" letter-spacing="4">YADAGIRIGUTTA • TELANGANA</text>
+</svg>
